@@ -1,0 +1,24 @@
+{
+  "id": "/mayor-adopt-a-kitten/",
+  "name": "市長、猫飼って！",
+  "short_name": "市長、猫飼って！",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e1eedc",
+  "theme_color": "#e1eedc",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
